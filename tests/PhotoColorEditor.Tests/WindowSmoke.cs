@@ -46,7 +46,7 @@ internal static class WindowSmoke
                     var lines = ((StackPanel)about.Content).Children.OfType<TextBlock>().ToArray();
                     var links = lines.SelectMany(line => line.Inlines.OfType<System.Windows.Documents.Hyperlink>()).Select(link => link.NavigateUri.AbsoluteUri);
                     if (!about.Title.Contains(title, StringComparison.Ordinal) || !lines.Any(line => line.Text.Contains("0.7.1 Beta")) ||
-                        !lines.Any(line => line.Text == "SyncPort.ai") || !links.SequenceEqual(new[] { "https://github.com/vfyang/PhotoColorEditor", "mailto:contact@syncport.ai" }))
+                        !lines.Any(line => line.Text == "SyncPort.ai") || !links.SequenceEqual(new[] { "https://github.com/SyncPort-ai/PhotoColorEditor", "mailto:contact@syncport.ai" }))
                         throw new InvalidOperationException("About must show the localized title, release version, publisher, repository and contact.");
                     about.Close();
                 }

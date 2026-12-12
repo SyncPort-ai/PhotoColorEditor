@@ -10,7 +10,7 @@ namespace PhotoColorEditor;
 
 public partial class MainWindow
 {
-    private const string RepositoryUrl = "https://github.com/vfyang/PhotoColorEditor";
+    private const string Repository = "SyncPort-ai/PhotoColorEditor";
     private const string ContactEmail = "contact@syncport.ai";
 
     private void AboutClicked(object sender, RoutedEventArgs e) => CreateAboutWindow().ShowDialog();
@@ -34,7 +34,7 @@ public partial class MainWindow
         panel.Children.Add(new TextBlock { Text = T("Version", version), Margin = new Thickness(0, 4, 0, 12) });
         panel.Children.Add(new TextBlock { Text = company, FontWeight = FontWeights.SemiBold });
         panel.Children.Add(new TextBlock { Text = copyright, Margin = new Thickness(0, 4, 0, 12) });
-        AddLink(T("ProjectRepository"), "GitHub · vfyang/PhotoColorEditor", RepositoryUrl);
+        AddLink(T("ProjectRepository"), "GitHub · " + Repository, "https://github.com/" + Repository);
         AddLink(T("Contact"), ContactEmail, "mailto:" + ContactEmail);
         panel.Children.Add(feedback);
         var close = new Button { Content = T("Close"), IsDefault = true, IsCancel = true, MinHeight = 44,
